@@ -163,6 +163,7 @@ const STAGES = [
   {k:'wilaya',l:'اللجنة الولائية',c:'#2e7046'},
   {k:'investigation',l:'التحقيق العقاري',c:'#b8862b'},
   {k:'deferred',l:'المؤجلون',c:'#8a8f5a'},
+  {k:'approved',l:'الموافقة',c:'#4d7d9a'},
   {k:'rejected',l:'المرفوضون',c:'#a33b3b'}
 ];
 const $ = id => document.getElementById(id);
@@ -185,6 +186,7 @@ function render(d){
     ['اللجنة الولائية', t.wilaya?t.wilaya.files:0],
     ['التحقيق العقاري', t.investigation?t.investigation.files:0],
     ['المؤجلون', t.deferred?t.deferred.files:0],
+    ['الموافقة', t.approved?t.approved.files:0],
     ['المرفوضون', t.rejected?t.rejected.files:0],
     ['الجداول المغلقة (ملفات)', t.closed?t.closed.files:0],
     ['المساحة الإجمالية (هكتار)', totalArea],
